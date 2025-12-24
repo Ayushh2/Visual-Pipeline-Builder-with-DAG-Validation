@@ -1,4 +1,4 @@
-# Pipeline Builder - Full Stack Application
+# Visual-Pipeline-Builder-with-DAG-Validation
 
 A modern, production-ready pipeline builder with a React frontend and FastAPI backend. Build, visualize, and validate node-based workflows with an intuitive drag-and-drop interface.
 
@@ -44,7 +44,7 @@ A modern, production-ready pipeline builder with a React frontend and FastAPI ba
 ## Project Structure
 
 ```
-ayush-project/
+PIPELINE-BUILDER-MAIN/
 ├── frontend/                 # React application
 │   ├── src/
 │   │   ├── nodes/           # Node components
